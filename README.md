@@ -55,7 +55,7 @@ Durante o desenvolvimento, foram praticados importantes conceitos de **Java e PO
 ```bash
 git clone https://github.com/claaudiohenriq/cofrinho.git
 ```
-1.Abra o projeto em uma IDE Java (Eclipse, IntelliJ, VS Code...)
+1.Abra o projeto em uma IDE Java (Eclipse, IntelliJ, VS Code...)  
 2.Execute a classe principal:
 ```bash
 Principal.java
